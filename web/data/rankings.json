@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-10 04:03",
+  "generated": "2026-11-17 04:26",
   "current_year": 2026,
   "index_name": "LFS Coverage Index",
   "source": "ILOSTAT (ilostat.ilo.org)",
@@ -1272,7 +1272,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M07",
+      "latest_period": "2026M09",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -1492,7 +1492,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M07",
+      "latest_period": "2026M09",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -2139,7 +2139,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M07",
+      "latest_period": "2026M09",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -2563,7 +2563,7 @@
       "frequency": 97.5,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026Q1",
+      "latest_period": "2026Q2",
       "best_periodicity": "Q",
       "periodicities": [
         "Q",
@@ -2571,18 +2571,7 @@
       ],
       "n_covered": 18,
       "n_total": 19,
-      "pending": {
-        "nso": "Agency for Statistics of Bosnia and Herzegovina",
-        "nso_latest": "2026Q2",
-        "periodicity": "Q",
-        "periods": [
-          "2026Q2"
-        ],
-        "count": 1,
-        "source": "https://bhas.gov.ba/data/Publikacije/Saopstenja/2026/LAB_00_2026_Q2_1_BS.pdf",
-        "checked": "2026-10-11",
-        "note": "Labour Force Survey (Anketa o radnoj snazi), quarterly. Q2 2026 (survey April-June 2026) first release dated 11/09/2026."
-      },
+      "pending": null,
       "sources": [
         {
           "name": "LFS - Labour Force Survey",
@@ -5200,7 +5189,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M07",
+      "latest_period": "2026M09",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -5420,7 +5409,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M07",
+      "latest_period": "2026M09",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -5640,7 +5629,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M07",
+      "latest_period": "2026M09",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -6072,7 +6061,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M07",
+      "latest_period": "2026M09",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -7394,7 +7383,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M07",
+      "latest_period": "2026M09",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -7614,7 +7603,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M08",
+      "latest_period": "2026M09",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -7838,7 +7827,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M07",
+      "latest_period": "2026M09",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -8946,7 +8935,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M07",
+      "latest_period": "2026M09",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -9826,7 +9815,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M07",
+      "latest_period": "2026M09",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -10050,7 +10039,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M07",
+      "latest_period": "2026M09",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -10685,7 +10674,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M08",
+      "latest_period": "2026M10",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -10698,6 +10687,10 @@
       "sources": [
         {
           "name": "LFS - EU Labour Force Survey",
+          "latest": 2026
+        },
+        {
+          "name": "LFS - Quarterly National Household Survey",
           "latest": 2026
         },
         {
@@ -10784,7 +10777,7 @@
         },
         "LUU_XLU4_SEX_AGE_RT": {
           "covered": true,
-          "latest": 2025,
+          "latest": 2026,
           "periodicity": "Q",
           "periodicities": [
             "Q",
@@ -11109,7 +11102,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M07",
+      "latest_period": "2026M09",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -11559,7 +11552,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M07",
+      "latest_period": "2026M09",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -13111,7 +13104,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026Q3",
+      "latest_period": "2026M10",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -13974,7 +13967,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M07",
+      "latest_period": "2026M09",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -14202,7 +14195,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M07",
+      "latest_period": "2026M09",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -14422,7 +14415,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M07",
+      "latest_period": "2026M09",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -15534,7 +15527,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M07",
+      "latest_period": "2026M09",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -17529,7 +17522,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M08",
+      "latest_period": "2026M09",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -17749,7 +17742,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M07",
+      "latest_period": "2026M09",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -18848,7 +18841,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M07",
+      "latest_period": "2026M09",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -19072,7 +19065,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M07",
+      "latest_period": "2026M09",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -19936,7 +19929,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M07",
+      "latest_period": "2026M09",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -20590,7 +20583,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026Q1",
+      "latest_period": "2026Q2",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -20599,18 +20592,7 @@
       ],
       "n_covered": 10,
       "n_total": 19,
-      "pending": {
-        "nso": "General Authority for Statistics (GASTAT)",
-        "nso_latest": "2026Q2",
-        "periodicity": "Q",
-        "periods": [
-          "2026Q2"
-        ],
-        "count": 1,
-        "source": "https://www.stats.gov.sa/en/statistics-tabs/-/categories/417515?tab=436312&category=417515&delta=60",
-        "checked": "2026-10-11",
-        "note": "Quarterly Labour Market Statistics (Labour Force Survey). Q2 2026 publication listed as newest (PDF upload ~30/09/2026; total unemployment 3.0%); Q3 2026 not listed."
-      },
+      "pending": null,
       "sources": [
         {
           "name": "LFS - Labour Force Survey",
@@ -21465,7 +21447,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M07",
+      "latest_period": "2026M09",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -21685,7 +21667,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M07",
+      "latest_period": "2026M09",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -21905,7 +21887,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M08",
+      "latest_period": "2026M09",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -23246,7 +23228,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M07",
+      "latest_period": "2026M09",
       "best_periodicity": "M",
       "periodicities": [
         "M",
