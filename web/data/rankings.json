@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-17 04:26",
+  "generated": "2026-11-24 05:51",
   "current_year": 2026,
   "index_name": "LFS Coverage Index",
   "source": "ILOSTAT (ilostat.ilo.org)",
@@ -6930,10 +6930,10 @@
       "country": "Egypt",
       "region": "Africa",
       "coverage": 94.9,
-      "frequency": 95.0,
-      "recency": 90.9,
-      "latest_year": 2024,
-      "latest_period": "2024Q4",
+      "frequency": 100.0,
+      "recency": 100.0,
+      "latest_year": 2025,
+      "latest_period": "2025",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -6947,13 +6947,9 @@
         "nso_latest": "2026Q1",
         "periodicity": "Q",
         "periods": [
-          "2025Q1",
-          "2025Q2",
-          "2025Q3",
-          "2025Q4",
           "2026Q1"
         ],
-        "count": 5,
+        "count": 1,
         "source": "https://www.capmas.gov.eg/publications/11",
         "checked": "2026-08-18",
         "note": "Labor Force Survey, quarterly bulletin. Q1 2026 issued June 2026. A Q2 2026 figure was announced by the Planning Minister but the CAPMAS period dropdown offers only First Quarter for 2026, so no Q2 bulletin is published."
@@ -6961,13 +6957,13 @@
       "sources": [
         {
           "name": "LFS - Labour Force Sample Survey",
-          "latest": 2024
+          "latest": 2025
         }
       ],
       "indicators": {
         "POP_XWAP_SEX_AGE_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "Q",
           "periodicities": [
             "Q",
@@ -6977,7 +6973,7 @@
         },
         "EAP_TEAP_SEX_AGE_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "M",
           "periodicities": [
             "M",
@@ -6988,7 +6984,7 @@
         },
         "EAP_DWAP_SEX_AGE_RT": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "Q",
           "periodicities": [
             "Q",
@@ -6998,7 +6994,7 @@
         },
         "EMP_TEMP_SEX_AGE_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "M",
           "periodicities": [
             "M",
@@ -7009,7 +7005,7 @@
         },
         "EMP_DWAP_SEX_AGE_RT": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "Q",
           "periodicities": [
             "Q",
@@ -7019,7 +7015,7 @@
         },
         "UNE_TUNE_SEX_AGE_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "M",
           "periodicities": [
             "M",
@@ -7030,7 +7026,7 @@
         },
         "UNE_DEAP_SEX_AGE_RT": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "M",
           "periodicities": [
             "M",
@@ -7048,7 +7044,7 @@
         },
         "EMP_TEMP_SEX_STE_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "Q",
           "periodicities": [
             "Q",
@@ -7078,7 +7074,7 @@
         },
         "EMP_NIFL_SEX_RT": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -7097,7 +7093,7 @@
         },
         "EAR_EMTA_SEX_ECO_CUR_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -7106,7 +7102,7 @@
         },
         "UNE_TUNE_SEX_AGE_DUR_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -7124,7 +7120,7 @@
         },
         "EMP_TEMP_SEX_GEO_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -7133,7 +7129,7 @@
         },
         "EMP_TEMP_SEX_AGE_DSB_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -7142,7 +7138,7 @@
         },
         "EMP_TEMP_SEX_EDU_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -15082,6 +15078,217 @@
       }
     },
     {
+      "iso3": "MDV",
+      "country": "Maldives",
+      "region": "Asia and the Pacific",
+      "coverage": 96.6,
+      "frequency": 62.5,
+      "recency": 100.0,
+      "latest_year": 2025,
+      "latest_period": "2025Q3",
+      "best_periodicity": "Q",
+      "periodicities": [
+        "Q",
+        "A"
+      ],
+      "n_covered": 18,
+      "n_total": 19,
+      "pending": null,
+      "sources": [
+        {
+          "name": "LFS - Labour Force Survey",
+          "latest": 2025
+        },
+        {
+          "name": "HIES - Household Income and Expenditure Survey",
+          "latest": 2019
+        }
+      ],
+      "indicators": {
+        "POP_XWAP_SEX_AGE_NB": {
+          "covered": true,
+          "latest": 2025,
+          "periodicity": "Q",
+          "periodicities": [
+            "Q",
+            "A"
+          ],
+          "via": null
+        },
+        "EAP_TEAP_SEX_AGE_NB": {
+          "covered": true,
+          "latest": 2025,
+          "periodicity": "Q",
+          "periodicities": [
+            "Q",
+            "A"
+          ],
+          "via": null
+        },
+        "EAP_DWAP_SEX_AGE_RT": {
+          "covered": true,
+          "latest": 2025,
+          "periodicity": "Q",
+          "periodicities": [
+            "Q",
+            "A"
+          ],
+          "via": null
+        },
+        "EMP_TEMP_SEX_AGE_NB": {
+          "covered": true,
+          "latest": 2025,
+          "periodicity": "Q",
+          "periodicities": [
+            "Q",
+            "A"
+          ],
+          "via": null
+        },
+        "EMP_DWAP_SEX_AGE_RT": {
+          "covered": true,
+          "latest": 2025,
+          "periodicity": "Q",
+          "periodicities": [
+            "Q",
+            "A"
+          ],
+          "via": null
+        },
+        "UNE_TUNE_SEX_AGE_NB": {
+          "covered": true,
+          "latest": 2025,
+          "periodicity": "Q",
+          "periodicities": [
+            "Q",
+            "A"
+          ],
+          "via": null
+        },
+        "UNE_DEAP_SEX_AGE_RT": {
+          "covered": true,
+          "latest": 2025,
+          "periodicity": "Q",
+          "periodicities": [
+            "Q",
+            "A"
+          ],
+          "via": null
+        },
+        "LUU_XLU4_SEX_AGE_RT": {
+          "covered": true,
+          "latest": 2025,
+          "periodicity": "Q",
+          "periodicities": [
+            "Q",
+            "A"
+          ],
+          "via": null
+        },
+        "EMP_TEMP_SEX_STE_NB": {
+          "covered": true,
+          "latest": 2025,
+          "periodicity": "Q",
+          "periodicities": [
+            "Q",
+            "A"
+          ],
+          "via": null
+        },
+        "EMP_TEMP_SEX_OCU_NB": {
+          "covered": true,
+          "latest": 2025,
+          "periodicity": "Q",
+          "periodicities": [
+            "Q",
+            "A"
+          ],
+          "via": null
+        },
+        "EMP_TEMP_SEX_ECO_NB": {
+          "covered": true,
+          "latest": 2025,
+          "periodicity": "Q",
+          "periodicities": [
+            "Q",
+            "A"
+          ],
+          "via": null
+        },
+        "EMP_NIFL_SEX_RT": {
+          "covered": true,
+          "latest": 2025,
+          "periodicity": "A",
+          "periodicities": [
+            "A"
+          ],
+          "via": null
+        },
+        "HOW_TEMP_SEX_ECO_NB": {
+          "covered": true,
+          "latest": 2025,
+          "periodicity": "Q",
+          "periodicities": [
+            "Q",
+            "A"
+          ],
+          "via": null
+        },
+        "EAR_EMTA_SEX_ECO_CUR_NB": {
+          "covered": true,
+          "latest": 2025,
+          "periodicity": "A",
+          "periodicities": [
+            "A"
+          ],
+          "via": null
+        },
+        "UNE_TUNE_SEX_AGE_DUR_NB": {
+          "covered": true,
+          "latest": 2025,
+          "periodicity": "A",
+          "periodicities": [
+            "A"
+          ],
+          "via": null
+        },
+        "EMP_TEMP_SEX_AGE_CCT_NB": {
+          "covered": true,
+          "latest": 2019,
+          "periodicity": "A",
+          "periodicities": [
+            "A"
+          ],
+          "via": "citizenship"
+        },
+        "EMP_TEMP_SEX_GEO_NB": {
+          "covered": false,
+          "latest": null,
+          "periodicity": null,
+          "periodicities": [],
+          "via": null
+        },
+        "EMP_TEMP_SEX_AGE_DSB_NB": {
+          "covered": true,
+          "latest": 2019,
+          "periodicity": "A",
+          "periodicities": [
+            "A"
+          ],
+          "via": null
+        },
+        "EMP_TEMP_SEX_EDU_NB": {
+          "covered": true,
+          "latest": 2025,
+          "periodicity": "A",
+          "periodicities": [
+            "A"
+          ],
+          "via": null
+        }
+      }
+    },
+    {
       "iso3": "MEX",
       "country": "Mexico",
       "region": "Americas",
@@ -15951,10 +16158,10 @@
       "country": "Montenegro",
       "region": "Europe and Central Asia",
       "coverage": 86.4,
-      "frequency": 95.0,
-      "recency": 90.9,
-      "latest_year": 2024,
-      "latest_period": "2024Q4",
+      "frequency": 100.0,
+      "recency": 100.0,
+      "latest_year": 2025,
+      "latest_period": "2025",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -15968,14 +16175,10 @@
         "nso_latest": "2026Q2",
         "periodicity": "Q",
         "periods": [
-          "2025Q1",
-          "2025Q2",
-          "2025Q3",
-          "2025Q4",
           "2026Q1",
           "2026Q2"
         ],
-        "count": 6,
+        "count": 2,
         "source": "https://monstat.org/uploads/files/ARS/2026/ARS%20saopstenje_2026_Q2.pdf",
         "checked": "2026-10-11",
         "note": "Anketa o radnoj snazi (Labour Force Survey), Q2 2026, released 17/09/2026 (unemployment 9.1%). Listed on MONSTAT ARS 2026 releases page (https://monstat.org/cg/page.php?id=2516&pageid=22) with Q1 and Q2 2026. Next release not shown. Not in Eurostat lfsi_emp_q, so tracked directly on MONSTAT."
@@ -15983,13 +16186,13 @@
       "sources": [
         {
           "name": "LFS - Labour Force Survey",
-          "latest": 2024
+          "latest": 2025
         }
       ],
       "indicators": {
         "POP_XWAP_SEX_AGE_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "Q",
           "periodicities": [
             "Q",
@@ -15999,7 +16202,7 @@
         },
         "EAP_TEAP_SEX_AGE_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "M",
           "periodicities": [
             "M",
@@ -16010,7 +16213,7 @@
         },
         "EAP_DWAP_SEX_AGE_RT": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "M",
           "periodicities": [
             "M",
@@ -16021,7 +16224,7 @@
         },
         "EMP_TEMP_SEX_AGE_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "M",
           "periodicities": [
             "M",
@@ -16032,7 +16235,7 @@
         },
         "EMP_DWAP_SEX_AGE_RT": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "M",
           "periodicities": [
             "M",
@@ -16043,7 +16246,7 @@
         },
         "UNE_TUNE_SEX_AGE_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "M",
           "periodicities": [
             "M",
@@ -16054,7 +16257,7 @@
         },
         "UNE_DEAP_SEX_AGE_RT": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "M",
           "periodicities": [
             "M",
@@ -16065,7 +16268,7 @@
         },
         "LUU_XLU4_SEX_AGE_RT": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "Q",
           "periodicities": [
             "Q",
@@ -16075,7 +16278,7 @@
         },
         "EMP_TEMP_SEX_STE_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "Q",
           "periodicities": [
             "Q",
@@ -16095,7 +16298,7 @@
         },
         "EMP_TEMP_SEX_ECO_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "Q",
           "periodicities": [
             "Q",
@@ -16112,7 +16315,7 @@
         },
         "HOW_TEMP_SEX_ECO_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "Q",
           "periodicities": [
             "Q",
@@ -16129,7 +16332,7 @@
         },
         "UNE_TUNE_SEX_AGE_DUR_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -16138,7 +16341,7 @@
         },
         "EMP_TEMP_SEX_AGE_CCT_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -16163,7 +16366,7 @@
         },
         "EMP_TEMP_SEX_EDU_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -35111,200 +35314,6 @@
         "EMP_TEMP_SEX_EDU_NB": {
           "covered": true,
           "latest": 2015,
-          "periodicity": "A",
-          "periodicities": [
-            "A"
-          ],
-          "via": null
-        }
-      }
-    },
-    {
-      "iso3": "MDV",
-      "country": "Maldives",
-      "region": "Asia and the Pacific",
-      "coverage": 96.6,
-      "frequency": 40.0,
-      "recency": 45.5,
-      "latest_year": 2019,
-      "latest_period": "2019",
-      "best_periodicity": "A",
-      "periodicities": [
-        "A"
-      ],
-      "n_covered": 18,
-      "n_total": 19,
-      "pending": null,
-      "sources": [
-        {
-          "name": "HIES - Household Income and Expenditure Survey",
-          "latest": 2019
-        }
-      ],
-      "indicators": {
-        "POP_XWAP_SEX_AGE_NB": {
-          "covered": true,
-          "latest": 2019,
-          "periodicity": "A",
-          "periodicities": [
-            "A"
-          ],
-          "via": null
-        },
-        "EAP_TEAP_SEX_AGE_NB": {
-          "covered": true,
-          "latest": 2019,
-          "periodicity": "A",
-          "periodicities": [
-            "A"
-          ],
-          "via": null
-        },
-        "EAP_DWAP_SEX_AGE_RT": {
-          "covered": true,
-          "latest": 2019,
-          "periodicity": "A",
-          "periodicities": [
-            "A"
-          ],
-          "via": null
-        },
-        "EMP_TEMP_SEX_AGE_NB": {
-          "covered": true,
-          "latest": 2019,
-          "periodicity": "A",
-          "periodicities": [
-            "A"
-          ],
-          "via": null
-        },
-        "EMP_DWAP_SEX_AGE_RT": {
-          "covered": true,
-          "latest": 2019,
-          "periodicity": "A",
-          "periodicities": [
-            "A"
-          ],
-          "via": null
-        },
-        "UNE_TUNE_SEX_AGE_NB": {
-          "covered": true,
-          "latest": 2019,
-          "periodicity": "A",
-          "periodicities": [
-            "A"
-          ],
-          "via": null
-        },
-        "UNE_DEAP_SEX_AGE_RT": {
-          "covered": true,
-          "latest": 2019,
-          "periodicity": "A",
-          "periodicities": [
-            "A"
-          ],
-          "via": null
-        },
-        "LUU_XLU4_SEX_AGE_RT": {
-          "covered": true,
-          "latest": 2019,
-          "periodicity": "A",
-          "periodicities": [
-            "A"
-          ],
-          "via": null
-        },
-        "EMP_TEMP_SEX_STE_NB": {
-          "covered": true,
-          "latest": 2019,
-          "periodicity": "A",
-          "periodicities": [
-            "A"
-          ],
-          "via": null
-        },
-        "EMP_TEMP_SEX_OCU_NB": {
-          "covered": true,
-          "latest": 2019,
-          "periodicity": "A",
-          "periodicities": [
-            "A"
-          ],
-          "via": null
-        },
-        "EMP_TEMP_SEX_ECO_NB": {
-          "covered": true,
-          "latest": 2019,
-          "periodicity": "A",
-          "periodicities": [
-            "A"
-          ],
-          "via": null
-        },
-        "EMP_NIFL_SEX_RT": {
-          "covered": true,
-          "latest": 2019,
-          "periodicity": "A",
-          "periodicities": [
-            "A"
-          ],
-          "via": null
-        },
-        "HOW_TEMP_SEX_ECO_NB": {
-          "covered": true,
-          "latest": 2019,
-          "periodicity": "A",
-          "periodicities": [
-            "A"
-          ],
-          "via": null
-        },
-        "EAR_EMTA_SEX_ECO_CUR_NB": {
-          "covered": true,
-          "latest": 2019,
-          "periodicity": "A",
-          "periodicities": [
-            "A"
-          ],
-          "via": null
-        },
-        "UNE_TUNE_SEX_AGE_DUR_NB": {
-          "covered": true,
-          "latest": 2019,
-          "periodicity": "A",
-          "periodicities": [
-            "A"
-          ],
-          "via": null
-        },
-        "EMP_TEMP_SEX_AGE_CCT_NB": {
-          "covered": true,
-          "latest": 2019,
-          "periodicity": "A",
-          "periodicities": [
-            "A"
-          ],
-          "via": "citizenship"
-        },
-        "EMP_TEMP_SEX_GEO_NB": {
-          "covered": false,
-          "latest": null,
-          "periodicity": null,
-          "periodicities": [],
-          "via": null
-        },
-        "EMP_TEMP_SEX_AGE_DSB_NB": {
-          "covered": true,
-          "latest": 2019,
-          "periodicity": "A",
-          "periodicities": [
-            "A"
-          ],
-          "via": null
-        },
-        "EMP_TEMP_SEX_EDU_NB": {
-          "covered": true,
-          "latest": 2019,
           "periodicity": "A",
           "periodicities": [
             "A"
