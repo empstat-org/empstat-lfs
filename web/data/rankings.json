@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-24 05:51",
+  "generated": "2026-12-01 10:32",
   "current_year": 2026,
   "index_name": "LFS Coverage Index",
   "source": "ILOSTAT (ilostat.ilo.org)",
@@ -3225,7 +3225,7 @@
       "frequency": 97.5,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026Q2",
+      "latest_period": "2026Q3",
       "best_periodicity": "Q",
       "periodicities": [
         "Q",
@@ -4749,7 +4749,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M08",
+      "latest_period": "2026M09",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -4973,7 +4973,7 @@
       "frequency": 97.5,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026Q2",
+      "latest_period": "2026Q3",
       "best_periodicity": "Q",
       "periodicities": [
         "Q",
@@ -7599,7 +7599,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M09",
+      "latest_period": "2026M10",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -8043,7 +8043,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026Q1",
+      "latest_period": "2026Q2",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -8052,18 +8052,7 @@
       ],
       "n_covered": 19,
       "n_total": 19,
-      "pending": {
-        "nso": "ONS",
-        "nso_latest": "2026Q2",
-        "periodicity": "Q",
-        "periods": [
-          "2026Q2"
-        ],
-        "count": 1,
-        "source": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/september2026",
-        "checked": "2026-10-11",
-        "note": "Labour Force Survey headline estimates in 'Labour market overview, UK'. The latest bulletin (15/09/2026) covers the rolling window May to July 2026, so the latest complete calendar quarter is still 2026Q2. The next release on 20/10/2026 (June to August window) will also still be 2026Q2. PAYE RTI payroll figures are admin data and excluded."
-      },
+      "pending": null,
       "sources": [
         {
           "name": "LFS - Labour Force Survey",
@@ -13730,10 +13719,10 @@
       "country": "Sri Lanka",
       "region": "Asia and the Pacific",
       "coverage": 96.6,
-      "frequency": 95.0,
-      "recency": 90.9,
-      "latest_year": 2024,
-      "latest_period": "2024Q4",
+      "frequency": 100.0,
+      "recency": 100.0,
+      "latest_year": 2025,
+      "latest_period": "2025Q4",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -13747,14 +13736,10 @@
         "nso_latest": "2026Q2",
         "periodicity": "Q",
         "periods": [
-          "2025Q1",
-          "2025Q2",
-          "2025Q3",
-          "2025Q4",
           "2026Q1",
           "2026Q2"
         ],
-        "count": 6,
+        "count": 2,
         "source": "https://www.statistics.gov.lk/Resource/en/LabourForce/Bulletins/LFS_Q2_Bulletin_2026.pdf",
         "checked": "2026-10-11",
         "note": "Quarterly Labour Force Survey bulletin. Q2 2026 bulletin (No. 113; data collected April-June 2026; unemployment 4.0%) published. The bulletin shows no release date; it was on the DCS site by 11/10/2026."
@@ -13762,13 +13747,13 @@
       "sources": [
         {
           "name": "LFS - Labour Force Survey",
-          "latest": 2024
+          "latest": 2025
         }
       ],
       "indicators": {
         "POP_XWAP_SEX_AGE_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "Q",
           "periodicities": [
             "Q",
@@ -13778,7 +13763,7 @@
         },
         "EAP_TEAP_SEX_AGE_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "M",
           "periodicities": [
             "M",
@@ -13789,7 +13774,7 @@
         },
         "EAP_DWAP_SEX_AGE_RT": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "M",
           "periodicities": [
             "M",
@@ -13800,7 +13785,7 @@
         },
         "EMP_TEMP_SEX_AGE_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "M",
           "periodicities": [
             "M",
@@ -13811,7 +13796,7 @@
         },
         "EMP_DWAP_SEX_AGE_RT": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "M",
           "periodicities": [
             "M",
@@ -13822,7 +13807,7 @@
         },
         "UNE_TUNE_SEX_AGE_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "M",
           "periodicities": [
             "M",
@@ -13833,7 +13818,7 @@
         },
         "UNE_DEAP_SEX_AGE_RT": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "M",
           "periodicities": [
             "M",
@@ -13844,7 +13829,7 @@
         },
         "LUU_XLU4_SEX_AGE_RT": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "Q",
           "periodicities": [
             "Q",
@@ -13854,7 +13839,7 @@
         },
         "EMP_TEMP_SEX_STE_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "Q",
           "periodicities": [
             "Q",
@@ -13864,7 +13849,7 @@
         },
         "EMP_TEMP_SEX_OCU_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "Q",
           "periodicities": [
             "Q",
@@ -13874,7 +13859,7 @@
         },
         "EMP_TEMP_SEX_ECO_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "Q",
           "periodicities": [
             "Q",
@@ -13884,7 +13869,7 @@
         },
         "EMP_NIFL_SEX_RT": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -13893,7 +13878,7 @@
         },
         "HOW_TEMP_SEX_ECO_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "Q",
           "periodicities": [
             "Q",
@@ -13903,7 +13888,7 @@
         },
         "EAR_EMTA_SEX_ECO_CUR_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -13912,7 +13897,7 @@
         },
         "UNE_TUNE_SEX_AGE_DUR_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -13928,7 +13913,7 @@
         },
         "EMP_TEMP_SEX_GEO_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -13937,7 +13922,7 @@
         },
         "EMP_TEMP_SEX_AGE_DSB_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -13946,7 +13931,7 @@
         },
         "EMP_TEMP_SEX_EDU_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -15296,7 +15281,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026Q2",
+      "latest_period": "2026Q3",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -16161,7 +16146,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2025,
-      "latest_period": "2025",
+      "latest_period": "2025Q4",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -17725,7 +17710,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M09",
+      "latest_period": "2026M10",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -18593,7 +18578,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026Q2",
+      "latest_period": "2026Q3",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -19268,7 +19253,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M09",
+      "latest_period": "2026Q3",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -22090,7 +22075,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M09",
+      "latest_period": "2026M10",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -30456,7 +30441,7 @@
       "pending": null,
       "sources": [
         {
-          "name": "LFS - National Labor Force Survey",
+          "name": "LFS - Labor Force Survey",
           "latest": 2021
         }
       ],
