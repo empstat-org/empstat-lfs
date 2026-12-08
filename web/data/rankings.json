@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01 10:32",
+  "generated": "2026-12-08 07:32",
   "current_year": 2026,
   "index_name": "LFS Coverage Index",
   "source": "ILOSTAT (ilostat.ilo.org)",
@@ -12217,7 +12217,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026Q3",
+      "latest_period": "2026M10",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -24539,7 +24539,7 @@
       "frequency": 100.0,
       "recency": 100.0,
       "latest_year": 2026,
-      "latest_period": "2026M10",
+      "latest_period": "2026M11",
       "best_periodicity": "M",
       "periodicities": [
         "M",
@@ -36844,10 +36844,10 @@
       "country": "New Caledonia",
       "region": "Other",
       "coverage": 79.7,
-      "frequency": 60.0,
-      "recency": 81.8,
-      "latest_year": 2023,
-      "latest_period": "2023",
+      "frequency": 65.0,
+      "recency": 90.9,
+      "latest_year": 2024,
+      "latest_period": "2024",
       "best_periodicity": "A",
       "periodicities": [
         "A"
@@ -36858,13 +36858,13 @@
       "sources": [
         {
           "name": "LFS - Labour Force Survey",
-          "latest": 2023
+          "latest": 2024
         }
       ],
       "indicators": {
         "POP_XWAP_SEX_AGE_NB": {
           "covered": true,
-          "latest": 2023,
+          "latest": 2024,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -36873,7 +36873,7 @@
         },
         "EAP_TEAP_SEX_AGE_NB": {
           "covered": true,
-          "latest": 2023,
+          "latest": 2024,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -36882,7 +36882,7 @@
         },
         "EAP_DWAP_SEX_AGE_RT": {
           "covered": true,
-          "latest": 2023,
+          "latest": 2024,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -36891,7 +36891,7 @@
         },
         "EMP_TEMP_SEX_AGE_NB": {
           "covered": true,
-          "latest": 2023,
+          "latest": 2024,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -36900,7 +36900,7 @@
         },
         "EMP_DWAP_SEX_AGE_RT": {
           "covered": true,
-          "latest": 2023,
+          "latest": 2024,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -36909,7 +36909,7 @@
         },
         "UNE_TUNE_SEX_AGE_NB": {
           "covered": true,
-          "latest": 2023,
+          "latest": 2024,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -36918,7 +36918,7 @@
         },
         "UNE_DEAP_SEX_AGE_RT": {
           "covered": true,
-          "latest": 2023,
+          "latest": 2024,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -36936,7 +36936,7 @@
         },
         "EMP_TEMP_SEX_STE_NB": {
           "covered": true,
-          "latest": 2023,
+          "latest": 2024,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -36993,7 +36993,7 @@
         },
         "EMP_TEMP_SEX_AGE_CCT_NB": {
           "covered": true,
-          "latest": 2023,
+          "latest": 2024,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -37016,7 +37016,7 @@
         },
         "EMP_TEMP_SEX_EDU_NB": {
           "covered": true,
-          "latest": 2023,
+          "latest": 2024,
           "periodicity": "A",
           "periodicities": [
             "A"
